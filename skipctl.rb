@@ -5,20 +5,20 @@
 class Skipctl < Formula
   desc "A tool to perform various network troubleshooting"
   homepage "https://github.com/kartverket/skipctl"
-  version "1.15.3"
+  version "1.15.4"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kartverket/skipctl/releases/download/v1.15.3/skipctl_Darwin_x86_64.tar.gz"
-      sha256 "c7150e25ea2aa7160de46d1fe9906f9972012129144638a6005b94e1a2a75581"
+      url "https://github.com/kartverket/skipctl/releases/download/v1.15.4/skipctl_Darwin_x86_64.tar.gz"
+      sha256 "eb7aeb5f72194b8d1396cac1c96e7925e568a6475a9784480fb346a3ac738e87"
 
       define_method(:install) do
         bin.install "skipctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kartverket/skipctl/releases/download/v1.15.3/skipctl_Darwin_arm64.tar.gz"
-      sha256 "258c882e50ffe72d8b1adc989cd5825d5c57a49d9bc138d677e878b5daa46ef6"
+      url "https://github.com/kartverket/skipctl/releases/download/v1.15.4/skipctl_Darwin_arm64.tar.gz"
+      sha256 "19e11733ebb27b69fdc20f7f461e2606243e5cbf1a0ae4facb15c17a97b0ebe2"
 
       define_method(:install) do
         bin.install "skipctl"
@@ -28,15 +28,15 @@ class Skipctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kartverket/skipctl/releases/download/v1.15.3/skipctl_Linux_x86_64.tar.gz"
-      sha256 "7d7bd0b3de9ad5b11682ec3d49bbbe97f31c16ae42a92fe9d33ad303bf50d610"
+      url "https://github.com/kartverket/skipctl/releases/download/v1.15.4/skipctl_Linux_x86_64.tar.gz"
+      sha256 "542776107800876ec990d77afcafe15bfffb1bcf2deaba829075fcd9287f4962"
       define_method(:install) do
         bin.install "skipctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kartverket/skipctl/releases/download/v1.15.3/skipctl_Linux_arm64.tar.gz"
-      sha256 "698ac4204697b518b48e73fc569bcaacccc89ae6bb7bc4b5acbabc61745d25aa"
+      url "https://github.com/kartverket/skipctl/releases/download/v1.15.4/skipctl_Linux_arm64.tar.gz"
+      sha256 "beb73bf243638766b11eb8c66026e6e30d698159cd75a0ba1a86d03516944ad3"
       define_method(:install) do
         bin.install "skipctl"
       end
